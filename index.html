@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jujutsu Kaisen</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+       <div class="logo">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHvW0eNJ3h_j_PfT-gnsmbh4GThUdgvf-jvQ&s" alt="Gojo Logo">
+</div>
+        <ul class="nav-links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#cursos">Cursos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    
+    <section class="perfil">
+    <div class="perfil-contenedor">
+        <img src="https://shapes.inc/api/public/banner/gojosatoru-z6td" 
+             alt="Satoru Gojo" 
+             class="foto-perfil">
+
+        <h2 class="nombre-perfil">Satoru Gojo</h2>
+
+        <p class="descripcion-perfil">
+            Esta página representa una academia inspirada en el poder del Vacío Infinito. 
+            Aquí aprenderás desarrollo web, programación y habilidades digitales 
+            con un estilo moderno, minimalista y dominante.
+        </p>
+    </div>
+</section>
+</header>
+<!-- EXPANSION DE DOMINIO -->
+<section class="dominio">
+    <div class="dominio-overlay">
+        <h2>Extension de dominio</h2>
+        <p>Vacio infinito.</p>
+    </div>
+</section>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Aprende. Domina. Trasciende.</h1>
+            <p>Desarrolla tus habilidades como si entrenaras con el hechicero más fuerte.</p>
+            <p>Aqui podras aprender las tecnicas de la hechiceria maldita</p>
+            <p>Es hora de extender tu dominio!!</p>
+            <a href="#cursos" class="btn">personas relacionadas</a>
+        </div>
+    </section>
+
+    <!-- SECCION CURSOS -->
+    <section id="cursos">
+        <h2>Personas relacionadas</h2>
+
+        <div class="contenedor-tarjetas">
+
+            <article class="tarjeta">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ81x3fuFdNjL72Hr0PCVe-4od4H0eyfWY5yw&s" alt="Yuji">
+                <div class="tarjeta-cuerpo">
+                    <h3>Yuji Itadori</h3>
+                    <p>Alumno mas fuerte.</p>
+                    <a href="#" class="btn">Ver detalle</a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFH69jmhU6F3rmhnm2zu8jHPSrzL7LVmRnNQ&s" alt="Ryomen">
+                <div class="tarjeta-cuerpo">
+                    <h3>Ryomen Sukuna</h3>
+                    <p>Enemigo, muy fuerte, asesino a Satoru Gojo.</p>
+                    <a href="#" class="btn">Ver detalle</a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9BuFggrbcaF7QsidK0z3j_BBexxNjhmNTMw&s" alt="Megumi">
+                <div class="tarjeta-cuerpo">
+                    <h3>Mierdumi Fushiculo</h3>
+                    <p>Hijo adoptivo, alumno, portador de las 10 sombras
+                        (asesino a su padre).</p>
+                    <a href="#" class="btn">Ver detalle</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+
+        <form class="formulario">
+            <div class="grid-form">
+                <div>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre" required>
+                </div>
+
+                <div>
+                    <label for="correo">Correo</label>
+                    <input type="email" id="correo" placeholder="tu@email.com" required>
+                </div>
+            </div>
+
+            <label for="asunto">Asunto</label>
+            <input type="text" id="asunto" placeholder="Asunto" required>
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+
+            <button type="submit" class="btn">Enviar mensaje</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>Satoru Gojo © 1990 - 2026 | Política de privacidad | Términos de uso</p>
+</footer>
+
+</body>
+</html>
